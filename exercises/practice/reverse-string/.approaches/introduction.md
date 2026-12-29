@@ -152,7 +152,7 @@ For a better test, the same functions were run on a string about 24k characters 
 |stri_reverse     |  37.4 µs|  37.8 µs|   26252|
 |vector_reverse   |  1.41 ms|  1.48 ms|     676|
 
-Differences are now much clearer, with `strsplit` approaches above a millisecond, UTF-8 approaches about 8x faster, and the library function >1000x faster.
+Differences are now much clearer, with `strsplit` approaches above a millisecond, UTF-8 approaches about 8x faster, and the library function about 40x faster.
 The overhead from vectorizing has disappeared.
 
 ## Which approach to use?
